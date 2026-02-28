@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+token.json
+reminder_emails.txt
+credentials.json
+client_secret*.json
